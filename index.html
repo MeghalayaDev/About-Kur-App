@@ -23,12 +23,14 @@
         <span class="brand-name">Ka Kur <span>App</span></span>
       </a>
 
-      <nav class="header-nav" aria-label="Main navigation">
+      <nav class="header-nav" id="main-navigation" aria-label="Main navigation">
         <a href="#about" data-lang="kha">Shaphang</a>
         <a href="#screenshots" data-lang="kha">Ki dur jong ka App</a>
+        <a href="#roadmap" data-lang="kha">Ka lynti</a>
         <a href="#videos" data-lang="kha">Ki video</a>
         <a href="#about" data-lang="en" hidden>About</a>
         <a href="#screenshots" data-lang="en" hidden>Screenshots</a>
+        <a href="#roadmap" data-lang="en" hidden>Roadmap</a>
         <a href="#videos" data-lang="en" hidden>Videos</a>
       </nav>
 
@@ -46,6 +48,14 @@
           </svg>
           <svg class="moon-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d="M20.2 15.1A8.3 8.3 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="Open menu" aria-controls="main-navigation" aria-expanded="false">
+          <svg class="menu-open-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <svg class="menu-close-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
           </svg>
         </button>
       </div>
@@ -139,7 +149,7 @@
                 <span data-lang="en" hidden>A closer look</span>
               </p>
               <h2 data-lang="kha">Ka kur jong phi, <em>ha ka kti jong phi.</em></h2>
-              <h2 data-lang="en" hidden>Your clan story, <em>in the palm of your hand.</em></h2>
+              <h2 class="single-line-heading" data-lang="en" hidden>Your clan story, <em>in the palm of your hand.</em></h2>
               <p data-lang="kha">Ka rukom kaba beit bad suk ban wad bad ban tip ia ki kur ki jait.</p>
               <p data-lang="en" hidden>A clear, simple way to explore the surnames and clan relationships.</p>
             </div>            
@@ -169,6 +179,8 @@
           </div>
         </div>
       </section>
+
+      <span class="scroll-trigger" id="after-screenshots" aria-hidden="true"></span>
 
       <section class="videos section-wrap section-space" id="videos">
         <div class="video-intro">
@@ -225,6 +237,81 @@
         </div>
       </section>
 
+      <section class="timeline-section section-space" id="roadmap">
+        <div class="section-wrap">
+          <div class="section-heading timeline-heading">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>
+              <span data-lang="kha">Ka jingthmu bad ki bynta</span>
+              <span data-lang="en" hidden>Our roadmap</span>
+            </p>
+            <h2 data-lang="kha">Ka lynti shaphrang<br><em>jong ka app.</em></h2>
+            <h2 data-lang="en" hidden>The road ahead<br><em>for Ka Kur App.</em></h2>
+          </div>
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">1</span>
+              <article class="timeline-card">
+                <h3 data-lang="kha">Ka Bynta 1 — Ka jinglum jingtip</h3>
+                <h3 data-lang="en" hidden>Phase 1 — Data Collection</h3>
+                <time datetime="2026-12-13">13, Dec 2026</time>
+                <p data-lang="kha">Lum ïa ki jingtip shaphang ki kur, ki jait bad ka sang na ki kot, ki tymmen bad ki paidbah.</p>
+                <p data-lang="en" hidden>Gather kur, jait, and sang information from books, elders, and the community.</p>
+              </article>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">2</span>
+              <article class="timeline-card">
+                <h3 data-lang="kha">Ka Bynta 2 — Pynbeit bad pynkhreh ia ki jingtip</h3>
+                <h3 data-lang="en" hidden>Phase 2 — Data Compilation &amp; Preparation</h3>
+                <time datetime="2027-01-13">13, Jan 2027</time>
+                <p data-lang="kha">Pynkhuid, pynshisha, pynbeit bad pynwandur ïa ki jingtip khnang ban suk ban wad.</p>
+                <p data-lang="en" hidden>Clean, verify, organise, and structure the data for search.</p>
+              </article>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">3</span>
+              <article class="timeline-card">
+                <h3 data-lang="kha">Ka Bynta 3 — Ka jingpyrshang kaba nyngkong</h3>
+                <h3 data-lang="en" hidden>Phase 3 — Draft Release</h3>
+                <time datetime="2027-01-17">17, Jan 2027</time>
+                <p data-lang="kha">Pyrshang noh ia ka app ban wad ki jait, lem bad ki paralok ba jan.</p>
+                <p data-lang="en" hidden>Small private release to test data, search clans, with close friends.</p>
+              </article>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">4</span>
+              <article class="timeline-card">
+                <h3 data-lang="kha">Ka Bynta 4 — Ka jingpynlait paidbah</h3>
+                <h3 data-lang="en" hidden>Phase 4 — Public Release</h3>
+                <time datetime="2027-01-21">21, Jan 2027</time>
+                <p data-lang="kha">Pynmih ia ka app na bynta baroh ki Khasi bad Jaintia, ha la ka ri bad shabar.</p>
+                <p data-lang="en" hidden>Open release for all Khasi and Jaintia users, at home and abroad.</p>
+              </article>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">5</span>
+              <article class="timeline-card">
+                <h3 data-lang="kha">Ka Bynta 5 — Ki jingai jingmut, jingpynbeit bad jingkyrpad</h3>
+                <h3 data-lang="en" hidden>Phase 5 — Public Feedback, Suggestions, Corrections, Requests</h3>
+                <time datetime="2027-02-28">28, Feb 2027</time>
+                <p data-lang="kha">Pdiang ia ki jingpynbeit, jingai jingmut bad jingkyrpad na ki user.</p>
+                <p data-lang="en" hidden>Collect corrections, suggestions, and requests from users.</p>
+              </article>
+            </li>
+            <li class="timeline-item">
+              <span class="timeline-marker" aria-hidden="true">6</span>
+              <article class="timeline-card">
+                <h3 data-lang="kha">Ka Bynta 6 — Ka jingpynbha</h3>
+                <h3 data-lang="en" hidden>Phase 6 — Refinement</h3>
+                <time datetime="2027-03-30">30, Mar 2027</time>
+                <p data-lang="kha">Pynbeit, pynshisha bad pynbha ia ka app katkum ki jingai jingmut ba la ioh.</p>
+                <p data-lang="en" hidden>Fix, verify, and improve the app based on real feedback.</p>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
       <section class="cta-band section-wrap">
         <div class="cta-inner">
           <div class="cta-decoration" aria-hidden="true">
@@ -236,10 +323,10 @@
               <span data-lang="kha">Ïarap ban pynroi ïa ka jingtip</span>
               <span data-lang="en" hidden>Help grow our shared knowledge</span>
             </p>
-            <h2 data-lang="kha">Ka jingtip jong phi<br><em>ka donkam.</em></h2>
-            <h2 data-lang="en" hidden>Your knowledge<br><em>matters.</em></h2>
-            <p data-lang="kha">Iasam ia ka jingtip shaphang ka jait jong phi ban pyniar ia ka jingtip kur jong ka imlang sahlang.</p>
-            <p data-lang="en" hidden>Share what you know about your clan and help preserve our community’s heritage.</p>
+            <h2 class="single-line-heading" data-lang="kha">Ka jingtip jong phi, <em>ka donkam.</em></h2>
+            <h2 class="single-line-heading" data-lang="en" hidden>Your knowledge <em>matters.</em></h2>
+            <p class="single-line-copy" data-lang="kha">Iasam ia ka jingtip shaphang ka jait jong phi ban pyniar ia ka jingtip kur jong ka imlang sahlang.</p>
+            <p class="single-line-copy" data-lang="en" hidden>Share what you know about your clan and help preserve our community’s heritage.</p>
             <a class="button button-primary" href="https://tynrai.in/ai-jingtip" target="_blank" rel="noopener noreferrer">
               <span data-lang="kha">Ai jingtip shaphang ka kur</span>
               <span data-lang="en" hidden>Submit clan details</span>
@@ -263,5 +350,11 @@
       <p data-lang="en" hidden>Preserving our roots, together.</p>
       <span class="footer-copyright">© <span id="year"></span> Ka Kur App</span>
     </footer>
+    <button class="scroll-top-button" id="scroll-to-top" type="button" aria-label="Scroll to top" hidden>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <!-- December 2026 - Na bynta ka burom u Blei, Amen. -->
   </body>
 </html>
