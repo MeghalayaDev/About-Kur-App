@@ -434,6 +434,18 @@ h1 em, h2 em { color: var(--accent); font-weight: 500; }
 .footer-brand .brand-name { color: var(--ink); font-size: 16px; }
 .footer-brand .brand-mark { width: 28px; }
 .site-footer p, .footer-copyright { margin: 0; font-size: 11px; }
+.footer-instagram {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 11px;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+.footer-instagram:hover,
+.footer-instagram:focus-visible { color: var(--accent); }
+.footer-instagram svg { width: 18px; height: 18px; }
 
 .scroll-top-button {
   position: fixed;
